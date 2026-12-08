@@ -1,0 +1,8 @@
+# 底层通讯（gateway）
+websockets>=12.0
+paramiko>=3.4.0
+
+# 后端接口层（api，按需启用）
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.7.0
